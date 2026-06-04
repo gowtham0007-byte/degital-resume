@@ -1,0 +1,279 @@
+:root {
+  --main-text-color-light: #000000; /* Black */
+  --secondary-text-color-light: rgb(51, 51, 51);
+  --border-color-light: #c0c0c0;
+  --bg-color-light: #ffffff;
+}
+
+/* Root Level CSS Variables (Dark Theme) */
+[data-theme="dark"] {
+  --main-text-color-light: #ffffff;
+  --secondary-text-color-light: #aaaaaa;
+  --border-color-light: #555555;
+  --bg-color-light: #15202b;
+}
+
+/* Global Styles */
+* {
+  font-family: 'Readex Pro', sans-serif;
+  line-height: 1.5rem;
+  box-sizing: border-box;
+  color: var(--main-text-color-light);
+}
+
+body {
+  background-color: var(--bg-color-light);
+  transition: background-color 0.3s ease;
+}
+
+p,
+span,
+li {
+  color: var(--secondary-text-color-light);
+  font-size: 1rem;
+  text-decoration: none;
+  font-weight: 500;
+  line-height: 1.9rem;
+}
+
+/* Theme Switcher Styles */
+#theme-switcher {
+  position: fixed;
+  right: 1em;
+  top: 1em;
+  display: flex;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.theme {
+  height: 30px;
+  width: 30px;
+  border-radius: 50%;
+  transition: all 0.2s ease-in-out;
+  border: 1px solid var(--border-color-light);
+}
+
+.theme:hover {
+  height: 35px;
+  width: 35px;
+}
+
+.theme-dark {
+  background-color: black;
+}
+
+.theme-light {
+  background-color: white;
+}
+
+/* Main Layout Styles */
+#container-main {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.section-page {
+  padding: 1em;
+  padding-bottom: 50px;
+}
+
+#wrapper-hero {
+  display: flex;
+  align-items: center;
+  gap: 4em;
+}
+
+#bio a {
+  font-weight: 300;
+}
+
+#username {
+  font-size: 48px;
+  line-height: 1;
+}
+
+#profile-picture {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 100%;
+}
+
+#email {
+  color: var(--secondary-text-color-light);
+}
+/* --- Social Media Links --- */
+#social-list {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap; /* Added as per video description */
+    gap: 15px; /* Added as per video description */
+    margin-top: 20px;
+}
+
+#social-list a {
+    text-decoration: none;
+    color: var(--link-color); /* Color mentioned in video */
+    font-weight: 500; /* Font weight mentioned in video */
+    font-size: 1.1em; /* Font size mentioned in video */
+    transition: color 0.3s ease, font-weight 0.3s ease; /* Transition mentioned in video */
+}
+
+#social-list a:hover {
+    color: var(--hover-color); /* Hover color change mentioned in video */
+    font-weight: 700; /* Hover font weight change mentioned in video */
+}
+
+/* --- Skills & Qualifications --- */
+#skills-list {
+    list-style: none; /* Removed list dots as per video description */
+    padding: 0;
+    margin: 0;
+}
+
+#skills-list li {
+    margin-bottom: 10px;
+    font-size: 1.1em;
+    color: var(--text-color);
+}
+
+/* --- Tech Stack Skills --- */
+#tech-stack-skills-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#tech-stack-skills-items span {
+    border: 1px solid var(--border-color); /* Border mentioned in video */
+    border-radius: 5px; /* Border radius mentioned in video */
+    padding: 8px 15px; /* Padding mentioned in video */
+    background-color: var(--card-background);
+    color: var(--text-color);
+    font-size: 0.9em;
+    display: flex;
+    align-items: center; /* Align items mentioned in video */
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+#tech-stack-skills-items span:hover {
+    background-color: var(--hover-color);
+    color: #fff;
+    border-color: var(--hover-color);
+}
+
+/* --- Work History --- */
+.work-history-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.work-history-item {
+    border: 1px solid var(--border-color); /* Border mentioned in video */
+    border-radius: 8px;
+    padding: 20px; /* Padding mentioned in video */
+    margin-bottom: 15px; /* Margin mentioned in video */
+    background-color: var(--card-background); /* Background color mentioned in video */
+    color: var(--text-color); /* Color mentioned in video */
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.work-history-item h4 {
+    margin-top: 0;
+    margin-bottom: 5px;
+    color: var(--link-color);
+    font-size: 1.3em;
+}
+
+.work-history-item p {
+    font-size: 0.9em;
+    color: var(--text-color);
+    margin-bottom: 15px;
+}
+
+.work-history-item ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin: 0;
+}
+
+.work-history-item li {
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+/* --- Projects & Accomplishments --- */
+#projects-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.card-project {
+    flex: 1;
+    min-width: 280px;
+    border: 1px solid var(--border-color); /* Border mentioned in video */
+    border-radius: 8px;
+    padding: 20px;
+    text-decoration: none;
+    color: var(--text-color); /* Color mentioned in video */
+    background-color: var(--card-background);
+    transition: background-color 0.3s ease, border-color 0.3s ease, transform 0.2s ease; /* Transitions mentioned in video */
+    display: block;
+}
+
+.card-project:hover {
+    background-color: var(--hover-color); /* Hover color change mentioned in video */
+    color: #fff;
+    transform: translateY(-5px);
+    border-color: var(--hover-color);
+}
+
+/* --- Media Queries for Responsiveness --- */
+@media screen and (max-width: 600px) { /* Max width 600px mentioned in video */
+    #container-main {
+        padding: 15px; /* Reducing padding */
+        margin: 10px; /* Adjusting margin */
+    }
+
+    #wrapper-hero {
+        flex-direction: column; /* Changing flex direction to column */
+        text-align: center;
+    }
+
+    #profile-picture {
+        width: 100px; /* Reducing width */
+        height: 100px; /* Reducing height */
+    }
+
+    #username {
+        font-size: 2em; /* Reducing font size */
+    }
+
+    #bio, #email, #skills-list li, .work-history-item p, .work-history-item li {
+        font-size: 0.9em; /* Reducing font size */
+    }
+
+    #social-list {
+        flex-direction: column; /* Changing flex direction to column */
+        align-items: center;
+        gap: 10px;
+    }
+
+    #tech-stack-skills-items span {
+        padding: 6px 10px; /* Reducing padding */
+        font-size: 0.8em;
+    }
+
+    .work-history-item {
+        padding: 15px; /* Reducing padding */
+        margin-bottom: 10px; /* Reducing margin */
+    }
+
+    #projects-list .card-project {
+        min-width: unset;
+        width: 100%;
+    }
+}
